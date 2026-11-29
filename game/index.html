@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ember Clash — Two-Player Fighting on Ember Pier</title>
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<main id="wrap">
+  <h1>Ember Clash</h1>
+  <p id="tagline">Ember the crimson fox vs Tide the wave warden — first to two rounds takes the pier.</p>
+  <canvas id="game" width="1280" height="720" aria-label="Ember Clash: a two-player fighting game. Ember versus Tide on Ember Pier at dusk."></canvas>
+  <p id="status" role="status" aria-live="polite"></p>
+  <section id="help" aria-label="Controls">
+    <div>
+      <h2>Player 1 — Ember</h2>
+      <p><b>A / D</b> move · <b>W</b> jump · <b>S</b> block · <b>F</b> jab · <b>G</b> kick · <b>H</b> heavy · <b>J</b> special</p>
+    </div>
+    <div>
+      <h2>Player 2 — Tide</h2>
+      <p><b>← / →</b> move · <b>↑</b> jump · <b>↓</b> block · <b>,</b> jab · <b>.</b> kick · <b>/</b> heavy · <b>'</b> special</p>
+    </div>
+    <div>
+      <h2>Match</h2>
+      <p><b>P</b> pause · <b>R</b> restart · <b>M</b> mute · <b>C</b> CPU opponent for P2 · double-tap ←/→ to dash</p>
+    </div>
+  </section>
+</main>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,71 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #120a1e;
+  color: #f2ead9;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+#wrap {
+  max-width: 1320px;
+  margin: 0 auto;
+  padding: 18px 20px 32px;
+}
+h1 {
+  margin: 0;
+  font-family: Georgia, serif;
+  font-size: 42px;
+  letter-spacing: 1px;
+  color: #ffb347;
+  text-shadow: 0 2px 18px rgba(226, 59, 46, 0.55);
+}
+#tagline {
+  margin: 4px 0 14px;
+  color: #cdd6e4;
+  font-size: 15px;
+}
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 3px solid #6e452e;
+  border-radius: 10px;
+  box-shadow: 0 0 0 2px #2b1a4e, 0 12px 48px rgba(0, 0, 0, 0.6);
+  background: #2b1a4e;
+  touch-action: none;
+  cursor: pointer;
+}
+#status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+#help {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+  margin-top: 16px;
+}
+#help div {
+  flex: 1 1 280px;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 8px;
+  padding: 10px 14px;
+}
+#help h2 {
+  margin: 0 0 6px;
+  font-size: 15px;
+  color: #ffd23e;
+}
+#help p {
+  margin: 0;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #d8dce6;
+}
+#help b {
+  color: #fff;
+}
